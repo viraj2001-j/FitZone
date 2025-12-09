@@ -1,0 +1,346 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f3;
+    margin: 0;
+    padding: 0;
+}
+
+.custom-navbar {
+    background-color: #003366;
+    padding: 25px;
+}
+
+.navbar .nav-img {
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.navbar .btn-danger {
+    border-radius: 20px;
+    padding: 8px 15px;
+    font-weight: bold;
+    background-color: #ff4500;
+    border: none;
+}
+
+.navbar .btn-danger:hover {
+    background-color: #e63900;
+    color: white;
+    border: 3px solid white;
+}
+
+.nav-link {
+    color: white;
+    font-size: 20px;
+}
+
+.nav-link:hover {
+    color: yellow;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+#img {
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.hero-section {
+    margin: 20px;
+    text-align: center;
+    padding: 10px 0;
+    color: white;
+    background-color: #004488; 
+    border-radius: 30px;
+}
+
+.carousel-inner img {
+    height: 600px;
+    object-fit: cover;
+    margin-top: 30px;
+}
+
+#hAbout img {
+    width: 500px;
+    height: 200px;
+}
+
+#hAbout p {
+    color: black;
+}
+
+.trainer-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.trainer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.trainer-card img {
+    height: 250px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.trainer-card .card-body {
+    background:  #ccc;
+    padding: 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.trainer-card h5 {
+    color: #333;
+    font-weight: bold;
+}
+
+.trainer-card p {
+    color: #555;
+    font-size: 14px;
+}
+
+.trainer-card .fw-bold {
+    color: #007bff; 
+}
+
+
+.offer-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.offer-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.offer-card img {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.offer-card .card-body {
+    background: #ccc;
+    padding: 20px;
+}
+
+.offer-card h5 {
+    color: #333;
+    font-weight: bold;
+}
+
+.offer-card p {
+    color: #555;
+    font-size: 14px;
+}
+
+
+.course-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.course-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.course-card img {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.course-card .card-body {
+    
+    background: #ccc;
+    padding: 20px;
+}
+
+.course-card h5 {
+    color: #333;
+    font-weight: bold;
+}
+
+.course-card p {
+    color: #555;
+    font-size: 14px;
+}
+
+.package-card .card-body {
+    background: #ccc;
+    padding: 20px;
+}
+
+.package-card img {
+    height: 180px;
+}
+
+.review-img {
+    height: 180px; 
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card-title {
+    color: #333;
+    font-weight: bold;
+}
+
+.text-warning {
+    font-size: 18px;
+}
+
+.review-author {
+    font-weight: bold;
+    color: #555;
+    margin-top: 10px;
+}
+
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: #ffffff;
+    padding: 5px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+
+}
+
+.whatsapp-button:hover {
+    border: 3px solid #fff;
+}
+
+.back{
+    position: fixed;
+    bottom: 70px;
+    right: 20px;
+    background-color: #000;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+    opacity: 0.5;
+    margin-bottom: 5px;
+    border: 2px solid #fff;
+}
+
+.back:hover {
+    border: 3px solid #fff;
+}
+
+.search {
+    margin-top: 10px;
+}
+
+.btn-success {
+    border-radius: 20px;
+    padding: 10px 50px;
+    font-weight: bold;
+    background-color: #ffcc00;
+    border: none;
+    color: black;
+}
+
+.btn-success:hover {
+    background-color: #ffaa00;
+    color: white;
+}
+
+.btn-primary {
+    border-radius: 20px;
+    padding: 10px 50px;
+    font-weight: bold;
+    background-color: #ffcc00;
+    border: none;
+    color: black;
+}
+
+.btn-primary:hover {
+    background-color: #ffaa00;
+    color: white;
+}
+
+.btn-info {
+    border-radius: 20px;
+    padding: 10px 50px;
+    font-weight: bold;
+    background-color: #ffcc00;
+    border: none;
+    color: black;
+  }
+  
+  .btn-info:hover {
+    background-color: #ffaa00;
+    color: white;
+  }
+
+.container {
+    background-color: white;
+    border: 3px solid black;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+  }
+  
+
+.footer {
+    background: #003366;
+    color: white;
+    padding: 20px;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 100px;
+  }
+  
+  .footer h5 {
+    color: #ffcc00;
+    font-weight: bold;
+  }
+  
+  .footer p {
+    color: #ddd;
+  }
+  
+  .footer .btn-outline-light {
+    border-color: #ffcc00;
+    color: #ffcc00;
+  }
+  
+  .footer .btn-outline-light:hover {
+    background-color: #ffcc00;
+    color: black;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}

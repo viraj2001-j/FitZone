@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f3;
+    margin: 0;
+    padding: 0;
+}
+
+h3 {
+    color: #003366;
+}
+
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #eef2f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+    margin: 0;
+}
+
+.signup {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    background: #fff;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 20px;
+
+}
+
+.btn-primary {
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    background-color: #ffcc00;
+    border: none;
+    color: black;
+}
+
+.btn-primary:hover {
+    background-color: #ffaa00;
+    color: white;
+}

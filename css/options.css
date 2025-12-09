@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f3;
+    margin: 0;
+    padding: 0;
+}
+
+
+.custom-navbar {
+    background: #003366;
+    padding: 15px;
+}
+
+.navbar .nav-img {
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.navbar .btn-danger {
+    border-radius: 20px;
+    padding: 8px 15px;
+    font-weight: bold;
+    background-color: #ff4500;
+    border: none;
+}
+
+.navbar .btn-danger:hover {
+    background-color: #e63900;
+    color: white;
+    border: 3px solid white;
+}
+
+.btn-primary {
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    background-color: #ffcc00;
+    color: black;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: 70px;
+    width: 600px;
+}
+
+.btn-primary:hover {
+    background-color: #ffaa00;
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+    margin-top: 100px;
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
